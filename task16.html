@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number toLocaleString Property</title>
+</head>
+<body>
+
+<h2>The  Number toLocaleString Property</h2>
+
+<p id="output"></p>
+
+<script>
+let num=12326542;
+let text = num.toLocaleString("en-IN", { style: "currency", currency: "INR" });
+let text2 = num.toLocaleString("en-US", {style:"currency", currency:"USD"});
+let text3= num.toLocaleString("en-GB", {style:"currency", currency:"EUR"});
+let text4 = num.toLocaleString("jp-JP", {style:"currency", currency:"JPY"});
+
+
+document.getElementById("output").innerHTML = num +"<br>"+text+"<br>"+text2+"<br>"+text3+"<br>"+text4;
+</script>
+
+</body>
+</html>

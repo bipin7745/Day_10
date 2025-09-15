@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The concat() Method</title>
+</head>
+<body>
+    <h1>Concat Method</h1>
+    <p id="output"></p>
+    <script>
+        const girls=["Cecilie", "Lone"];
+        const Boys=["Emil", "Tobias", "Linus"];
+        const array = ["Robin", "Morgan"];
+        const Children=Boys.concat(girls);
+        
+        const array2=Boys.concat(girls,array);
+        document.getElementById("output").innerHTML=Children+"<br>"+array2;
+    </script>
+</body>
+</html>

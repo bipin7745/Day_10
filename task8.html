@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascipt parseFloat Method</title>
+</head>
+<body>
+    <p>The parseFloat() method converts variables to parseFloat:</p>
+    <p id="output"></p>
+    <script>
+      
+        document.getElementById("output").innerHTML=
+        parseFloat("10")+"<br>"+
+        parseFloat("   10")+"<br>"+
+        parseFloat("10      ")+"<br>"+
+        parseFloat("  10  ")+"<br>"+
+        parseFloat("10.45")+"<br>"+
+        parseFloat("10,45")+"<br>"+
+        parseFloat("10+10")+"<br>"+
+        parseFloat(" 10  45")+"<br>"+
+        parseFloat("xyz")+"<br>";
+    </script>
+</body>
+</html>

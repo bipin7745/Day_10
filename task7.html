@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascipt parseInt Method</title>
+</head>
+<body>
+    <p>The parseInt() method converts variables to parseInts:</p>
+    <p id="output"></p>
+    <script>
+      
+        document.getElementById("output").innerHTML=
+        parseInt("10")+"<br>"+
+        parseInt("   10")+"<br>"+
+        parseInt("10      ")+"<br>"+
+        parseInt("  10  ")+"<br>"+
+        parseInt("10.45")+"<br>"+
+        parseInt("10,45")+"<br>"+
+        parseInt("10+10")+"<br>"+
+        parseInt(" 10  45")+"<br>"+
+        parseInt("xyz")+"<br>";
+    </script>
+</body>
+</html>

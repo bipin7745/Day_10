@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrary FindIndex() Method</title>
+</head>
+<body>
+    <p id="output"></p>
+    <script>
+        const a= [4,5, 9, 16, 20,25, 29];
+        let b=a.findIndex(findValue);
+        document.getElementById("output").innerHTML="first number of 18 is "+b;
+        function findValue(value,index,array)
+        {
+            return value>18;
+        }
+    </script>
+</body>
+</html>

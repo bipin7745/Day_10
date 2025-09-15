@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascipt Number Method</title>
+</head>
+<body>
+    <p>The Number() method converts variables to numbers:</p>
+    <p id="output"></p>
+    <script>
+      
+        document.getElementById("output").innerHTML=
+        Number(true)+"<br>"+
+        Number(false)+"<br>"+
+        Number("10")+"<br>"+
+        Number("   10")+"<br>"+
+        Number("10      ")+"<br>"+
+        Number("  10  ")+"<br>"+
+        Number("10.45")+"<br>"+
+        Number("10,45")+"<br>"+
+        Number("10+10")+"<br>"+
+        Number(" 10  45")+"<br>"+
+        Number("xyz")+"<br>";
+    </script>
+</body>
+</html>

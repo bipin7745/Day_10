@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reverse and toReversed</title>
+  </head>
+  <body>
+    <p id="output"></p>
+    <p id="output2"></p>
+    <p id="output3"></p>
+    <script>
+      const points = [40, 100, 1, 5, 25, 10];
+      document.getElementById("output").innerHTML = points;
+
+      points.sort(function (a, b) {
+        return a - b;
+      });
+      document.getElementById("output2").innerHTML = points;
+        points.sort(function (a, b) {
+        return b - a;
+      });
+      document.getElementById("output3").innerHTML = points;
+    </script>
+  </body>
+</html>

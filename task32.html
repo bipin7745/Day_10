@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reverse and toReversed</title>
+  </head>
+  <body>
+    <p id="output"></p>
+    <p id="output2"></p>
+    <script>
+      const months = ["Jan", "Feb", "Mar", "Apr"];
+      const months1=["Jun","Jul","Oct","Sep"];
+      const reversed = months.reverse();
+      const reversed1=months1.toReversed();
+      document.getElementById("output").innerHTML=reversed+"<br>"+reversed1;
+    </script>
+  </body>
+</html>

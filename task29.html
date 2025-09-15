@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>the Splice</title>
+  </head>
+  <body>
+    <h1>The Splice() Method</h1>
+    <p id="output"></p>
+    <p id="output1"></p>
+    <script>
+      const fruits = ["Banana", "Orange", "Apple", "Mango"];
+      document.getElementById("output").innerHTML = fruits;
+
+      fruits.splice(2, 0, "Lemon", "Kiwi");
+      document.getElementById("output1").innerHTML = fruits;
+    </script>
+  </body>
+</html>
